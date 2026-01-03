@@ -1,15 +1,8 @@
-# Welcome to Bookify Project 📚
+# Welcome to MyCash Backend Documentation
 
-This wiki provides comprehensive documentation for the Bookify application.
+This wiki contains the main documentation for the MyCash Backend project.
 
-## 🚀 About the Project
-Bookify is a system designed to manage [اكتب هنا غرض المشروع، مثلاً: book rentals or library management].
+## Documentation Pages
 
-## 🛠️ Tech Stack
-* **Backend:** .NET Core / C#
-* **Database:** SQL Server
-* **Architecture:** Clean Architecture / Onion Architecture
-
-## 📖 Wiki Sections
-1. [Installation Guide](Installation)
-2. [API Reference](API-Reference)
+- [Architecture](Architecture) – Learn about the project's architecture and layers.
+- [Request Lifecycle](Request-Lifecycle) – Understand how requests flow through the system.
